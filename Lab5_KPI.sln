@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab5_KPI", "Lab6_KPI\Lab5_KPI.csproj", "{99CE3152-EF3B-4E07-8518-4F41D81C51B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99CE3152-EF3B-4E07-8518-4F41D81C51B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99CE3152-EF3B-4E07-8518-4F41D81C51B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99CE3152-EF3B-4E07-8518-4F41D81C51B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99CE3152-EF3B-4E07-8518-4F41D81C51B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF3CB0FF-6A56-4B28-88AA-9F9789D7DFEA}
+	EndGlobalSection
+EndGlobal
